@@ -1,0 +1,6 @@
+{
+  "name": "Indu Ice Cream — Ice Cream With Roots",
+  "description": "Small-batch artisanal Indian ice creams and sorbets crafted with clean ingredients in Bandra West, Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
